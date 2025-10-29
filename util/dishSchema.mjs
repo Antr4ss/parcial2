@@ -26,8 +26,6 @@ const dishSchema = new mongoose.Schema({
         type: String,
         default: ""
     }
-}, {
-    collection: 'data'
 });
 
 const Dish = mongoose.model('Dish', dishSchema);
